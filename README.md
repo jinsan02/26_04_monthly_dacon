@@ -20,7 +20,7 @@ DACON 4월 대회
 
 ## 3. 기술 스택
 
-![Python](https://img.shields.io/badge/Python-34465A?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-34465A?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-34465A?style=flat-square)
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" height="28" alt=""> **Python** <img src="https://raw.githubusercontent.com/microsoft/LightGBM/master/docs/logo/LightGBM_logo_black_text.svg" height="28" alt=""> **LightGBM** <img src="https://raw.githubusercontent.com/catboost/catboost/master/logo/catboost.png" height="28" alt=""> **CatBoost**
 
 ## 4. WBS
 
